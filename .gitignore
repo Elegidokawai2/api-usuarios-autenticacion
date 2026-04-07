@@ -1,0 +1,19 @@
+# Entorno virtual
+venv/
+env/
+ENV/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Base de datos
+db.sqlite3
+*.sqlite3
+
+# Archivos de migraciones (opcional)
+migrations/
+!migrations/__init__.py
